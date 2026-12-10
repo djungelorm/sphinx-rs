@@ -1,0 +1,2 @@
+v0.1.0
+ * The rust domain, with the module, struct, enum, trait, type, fn, const, field and variant directives and their roles
